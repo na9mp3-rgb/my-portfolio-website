@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 35px 15px;
+        }
+
+        .card {
+            background: #1e293b;
+            margin: 15px auto;
+            padding: 20px;
+            max-width: 400px;
+            border-radius: 12px;
+        }
+
+        a {
+            color: #38bdf8;
+        }
+
+        footer {
+            padding: 20px;
+            background: #1e293b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <div class="card">
+            <p>Hello! I am a student learning
+            Information Technology and Web Development.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>My Skills</h2>
+        <div class="card">
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>My Projects</h2>
+        <div class="card">
+            <p>My first Portfolio Website</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <p>Email: your-email@example.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
+
+</body>
+</html>
